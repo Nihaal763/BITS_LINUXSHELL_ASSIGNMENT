@@ -1,0 +1,94 @@
+You must perform all operations without making any configuration changes to the system.
+These tasks should be executed within your own user account. Since uptime, processes, memory usage,disk usage, and background jobs vary across systems and users, each student’s output will be unique.
+
+1. System Uptime Verification
+Display the time elapsed since the system was last booted.
+ANSWER:
+=======
+uptime
+Explanation:
+============
+This command displays how long the system has been running since the last boot along with current load information.
+
+2. User Process Listing
+List all processes currently running under your user account.
+ANSWER:
+=========
+ps -u $USER
+Explanation:
+============
+This command lists all processes that are currently running under my user account.
+
+3. CPU Usage Analysis
+Identify the process that is consuming the highest CPU usage among your running processes.
+ANSWER:
+=======
+top
+Explanation:
+============
+This command displays real-time system processes and resource usage, allowing identification of the process consuming the highest CPU.
+
+4. Background Process Execution
+Start a command in the background and verify that it is running.
+ANSWER:
+=======
+sleep 300 &
+jobs
+Explanation:
+============
+This command starts a process in the background and jobs confirms that the background process is running.
+
+5. Process Priority Management
+Change the priority (niceness) of one of your running processes and display the updated priority.
+ANSWER:
+=======
+renice 10 -p 1506 
+//because in my linux system the PID number is 1506
+EXPLANATION:
+=============
+This command changes the priority (niceness) of a running process and displays the updated priority value.
+
+6. Memory Usage Monitoring
+Display memory usage information in a human-readable format.
+ANSWER:
+=======
+free -h 
+Explanation:
+============
+This command shows the system’s memory usage in a human-readable format, including used, free, and available memory.
+
+7. Disk Space Inspection
+Display the disk space usage of the filesystem where your home directory resides.
+ANSWER:
+=======
+df -h ~
+Explanation:
+=============
+This command displays disk space usage of the filesystem where my home directory resides in a readable format.
+
+8. Shell Identification
+Display the name of the shell currently in use.
+ANSWER:
+=======
+echo $SHELL
+EXPLANATION:
+=============
+This command displays the name and path of the shell currently being used in the terminal session.
+
+9. Output Redirection
+Redirect the output of a system information command of your choice into a file named system_report.txt.
+ANSWER:
+=======
+uname -a > system_report.txt
+EXPLANATION:
+============
+This command redirects the output of a system information command into a file named system_report.txt.
+
+10. Disk Usage Visualization
+Demonstrate the usage of the ncdu tool using appropriate options and briefly explain what it shows.
+ANSWER:
+=======
+Explanation:
+============
+I don't know why in Linux shell it is unable to find ncdu tool and showing command not found 
+ncdu provides an interactive disk usage visualization.

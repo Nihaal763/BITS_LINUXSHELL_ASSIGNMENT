@@ -1,0 +1,91 @@
+You have been asked to understand how Linux manages files using links and disk usage information.As part of your role, you will perform the following operations within your own user space.
+
+
+1. File Creation
+Create a file named sample_data.txt in your home directory and add some sample text to it.
+ANSWER:
+=======
+echo "Sample data for links" > ~/sample_data.txt
+Explanation:
+============
+This command creates a file and writes sample text into it.
+
+2. Hard Link Creation
+Create a hard link to sample_data.txt named sample_hard.txt.
+ANSWER:
+==========
+ln ~/sample_data.txt ~/sample_hard.txt
+Explanation:
+=============
+This command creates a hard link to the original file.
+
+3. Symbolic Link Creation
+Create a symbolic (soft) link to sample_data.txt named sample_soft.txt.
+ANSWER:
+=======
+ln -s ~/sample_data.txt ~/sample_soft.txt
+Explanation:
+============
+This command creates a symbolic (soft) link.
+
+4. Inode Verification
+Display the inode numbers of sample_data.txt, sample_hard.txt, and sample_soft.txt.
+ANSWER:
+=======
+ls -i ~/sample_data.txt ~/sample_hard.txt ~/sample_soft.txt
+Explanation:
+============
+This command displays inode numbers of the files.
+
+5. Inode Analysis
+Identify which files share the same inode number and briefly explain the reason.
+Explanation:
+============
+sample_data.txt and sample_hard.txt share the same inode because hard links point to the same inode, while symbolic links have a different inode.
+
+6. File Metadata Inspection
+Display detailed file information (permissions, ownership, size, timestamps) of sample_data.txt.
+ANSWER:
+=======
+ls -l ~/sample_data.txt
+Explanation:
+=============
+This command displays detailed file metadata.
+
+7. Disk Usage Check
+Display the disk usage of your home directory in a human-readable format.
+ANSWER:
+=======
+du -sh ~
+Explanation:
+=============
+This command shows total disk usage of the home directory.
+
+8. File Size Overview
+Display the size of each file present in your home directory in a human-readable format.
+ANSWER:
+=======
+ls -lh ~
+Explanation:
+============
+This command displays file sizes in a human-readable format.
+
+9. Link Deletion Test
+Delete the symbolic link sample_soft.txt and verify that the original file sample_data.txt is unaffected.
+ANSWER:
+=======
+rm ~/sample_soft.txt
+ls ~/sample_data.txt
+Explanation:
+============
+This confirms that deleting a symbolic link does not affect the original file.
+
+10. Disk Utility Demonstration
+Demonstrate the usage of du and df commands using various useful options and briefly explain the output.
+ANSWER:
+========
+du -h ~
+df -h
+Explanation:
+============
+du shows directory sizes, while df shows filesystem disk space usage.

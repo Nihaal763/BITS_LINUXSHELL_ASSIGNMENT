@@ -1,0 +1,102 @@
+You are working as a junior system administrator responsible for organizing project- related files in your home directory.
+Your supervisor wants you to demonstrate your understanding of Linux file and directory management commands.
+
+
+1. Project Workspace Setup
+Create a directory named documents inside your home directory. This directory will store your project-related files.
+ANSWER:
+=======
+mkdir ~/documents
+Explanation:
+=============
+This command creates a directory named documents inside my home directory.
+
+2. File Creation
+Navigate into the documents directory and create a file named plan.txt.
+ANSWER:
+========
+cd ~/documents
+touch plan.txt
+Explanation:
+I navigated into the documents directory and created an empty file named plan.txt.
+
+3. Content Addition
+Write some sample text of your choice into the plan.txt file. The content can be a short project note or reminder.
+ANSWER:
+========
+echo "Finish Linux lab assignment" > plan.txt
+Explanation:
+============
+This command writes sample project-related text into plan.txt.
+
+
+4. File Metadata Verification
+Display the permissions and ownership details of the plan.txt file. Ensure your username appears in the output.
+ANSWER:
+========
+ls -l plan.txt
+Explanation:
+=============
+This command displays permissions, ownership, and other metadata of plan.txt.
+
+5. File Duplication
+Create a copy of plan.txt and name it plan_copy.txt.
+ANSWER:
+========
+cp plan.txt plan_copy.txt
+Explanation:
+=============
+This command creates a copy of plan.txt named plan_copy.txt.
+
+6. Directory Renaming
+Rename the documents directory to project_documents to reflect the project scope more clearly.
+ANSWER:
+========
+cd ~
+mv documents project_documents
+Reason:
+=========
+Unfortuanately I had named the project_documents as poject_documents so I had moved from poject_documents to project_documents and deleted it.
+Please Excuse me.
+Explanation:
+============
+This command renames the documents directory to project_documents.
+
+7. Archival Structure
+Inside the project_documents directory, create a subdirectory named archive.
+ANSWER:
+========
+cd project_documents
+mkdir archive
+Explanation:
+=============
+Enter into a project_documents directory using command cd project_documents and then create a subdirectory named archieve
+in it using a command mkdir archive.
+
+
+8. File Organization
+Move plan_copy.txt into the archieve subdirectory.
+ANSWER:
+========
+mv ~/project_documents/plan_copy.txt ~/project_documents/archieve/
+Explanation:
+=============
+This command moves plan_copy.txt into the archieve directory.
+
+9. Recursive Listing
+List all files and subdirectories inside project_documents recursively so that the complete directory structure is visible.
+ANSWER:
+=======
+ls -R ~/project_documents
+Explanation:
+=============
+This command recursively lists all files and subdirectories.
+
+10. Path Verification
+Display the absolute path of the plan_copy.txt file after it has been moved to the archive directory.
+ANSWER:
+========
+realpath ~/project_documents/archieve/plan_copy.txt
+Explanation:
+=============
+This command displays the absolute path of the moved file.
